@@ -102,8 +102,8 @@ export function calculateRemesa(
       explanationFormula: `${formatNumberWithDots(safeAmount, 0)} ÷ ${safeRate.toString().replace('.', ',')} = ${formatVES(vesResult, true)}`,
     };
   } else {
-    // Formula: Monto en Bolívares multiplicado por tasa 2,70 = Pesos
-    const safeRate = vesToCopRate > 0 ? vesToCopRate : 2.70;
+    // Formula: Monto en Bolívares multiplicado por tasa 2,80 = Pesos
+    const safeRate = vesToCopRate > 0 ? vesToCopRate : 2.80;
     const copResult = safeAmount * safeRate;
     return {
       fromAmount: safeAmount,
