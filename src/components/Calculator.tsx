@@ -36,7 +36,7 @@ export const Calculator: React.FC<CalculatorProps> = ({
   // View mode: both side-by-side or single focused
   const [viewMode, setViewMode] = useState<'both' | 'cop_to_ves' | 'ves_to_cop'>('both');
 
-  // Calculator 1: Pesos a Bolívares (COP -> VES, rate 3.70, division)
+  // Calculator 1: Pesos a Bolívares (COP -> VES, rate 3.85, division)
   const [copInput, setCopInput] = useState<string>('100000');
   const [copPayment, setCopPayment] = useState<string>('Nequi');
   const [copiedCop, setCopiedCop] = useState<boolean>(false);
@@ -64,8 +64,8 @@ export const Calculator: React.FC<CalculatorProps> = ({
   const numCop = parseFloat(copInput.replace(/[^0-9.]/g, '')) || 0;
   const numVes = parseFloat(vesInput.replace(/[^0-9.]/g, '')) || 0;
 
-  // Calculadora 1: COP a VES (Pesos / 3.70 = Bolívares con enteros y 2 decimales)
-  const safeCopRate = rates.copToVesRate > 0 ? rates.copToVesRate : 3.70;
+  // Calculadora 1: COP a VES (Pesos / 3.85 = Bolívares con enteros y 2 decimales)
+  const safeCopRate = rates.copToVesRate > 0 ? rates.copToVesRate : 3.85;
   const vesCalculated = numCop / safeCopRate;
   const vesExactFormatted = `${formatNumberWithDots(vesCalculated, 2)} Bs`;
   const vesIntegerFormatted = `${formatNumberWithDots(Math.round(vesCalculated), 0)} Bs`;
@@ -302,7 +302,7 @@ Slogan: "Cambia rápido y seguro con nosotros"`;
           }`}
         >
         {/* ==================================================================== */}
-        {/* CALCULADORA 1: PESOS A BOLÍVARES (División entre 3.70)               */}
+        {/* CALCULADORA 1: PESOS A BOLÍVARES (División entre 3.85)               */}
         {/* ==================================================================== */}
         {(viewMode === 'both' || viewMode === 'cop_to_ves') && (
           <div className="bg-gradient-to-br from-neutral-900 via-[#1d0305] to-[#2b0407] rounded-3xl border-2 border-red-500/50 p-6 sm:p-8 shadow-2xl relative overflow-hidden text-white flex flex-col justify-between">

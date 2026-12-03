@@ -64,7 +64,7 @@ async function startServer() {
             numStr = numStr.replace(/\./g, '').replace(',', '.');
           }
           const val = parseFloat(numStr);
-          if (val > 0 && val !== 2026 && val !== 3.80 && val !== 2.76 && val !== 3.75 && val !== 2.80 && val !== 2.70 && val !== 2.6 && val !== 3.55 && val !== 2.68 && val !== 3.50 && val !== 3.60 && val !== 3.70 && val !== 3.65 && val !== 2.75 && val !== 2.65 && val !== 380 && val !== 276 && val !== 375 && val !== 280 && val !== 270 && val !== 355 && val !== 268 && val !== 350 && val !== 360 && val !== 370 && val !== 365 && val !== 275 && val !== 265) {
+          if (val > 0 && val !== 2026 && val !== 3.85 && val !== 3.80 && val !== 2.76 && val !== 3.75 && val !== 2.80 && val !== 2.70 && val !== 2.6 && val !== 3.55 && val !== 2.68 && val !== 3.50 && val !== 3.60 && val !== 3.70 && val !== 3.65 && val !== 2.75 && val !== 2.65 && val !== 385 && val !== 380 && val !== 276 && val !== 375 && val !== 280 && val !== 270 && val !== 355 && val !== 268 && val !== 350 && val !== 360 && val !== 370 && val !== 365 && val !== 275 && val !== 265) {
             amount = val;
             break;
           }
@@ -226,7 +226,7 @@ async function startServer() {
   app.post('/api/chat', async (req, res) => {
     try {
       const { message, history, rates } = req.body;
-      const copRate = Number(rates?.copToVesRate) || 3.70;
+      const copRate = Number(rates?.copToVesRate) || 3.85;
       const vesRate = Number(rates?.vesToCopRate) || 2.80;
 
       const systemInstruction = `Eres OrionBot, la mascota y asistente virtual oficial con inteligencia artificial de Divisas Orion (plataforma líder de giros y remesas entre Colombia 🇨🇴 y Venezuela 🇻🇪).

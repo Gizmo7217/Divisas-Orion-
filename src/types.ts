@@ -1,7 +1,7 @@
 export type CurrencyDirection = 'COP_TO_VES' | 'VES_TO_COP';
 
 export interface ExchangeRates {
-  copToVesRate: number; // e.g. 3.70 (COP / rate = VES)
+  copToVesRate: number; // e.g. 3.85 (COP / rate = VES)
   vesToCopRate: number; // e.g. 2.80 (VES * rate = COP)
   lastUpdated: string;
   whatsappNumber: string; // e.g. 573135459314 (internal protected)
