@@ -226,8 +226,8 @@ async function startServer() {
   app.post('/api/chat', async (req, res) => {
     try {
       const { message, history, rates } = req.body;
-      const copRate = Number(rates?.copToVesRate) || 3.85;
-      const vesRate = Number(rates?.vesToCopRate) || 2.80;
+      const copRate = Number(rates?.copToVesRate) || 3.75;
+      const vesRate = Number(rates?.vesToCopRate) || 2.75;
 
       const systemInstruction = `Eres OrionBot, la mascota y asistente virtual oficial con inteligencia artificial de Divisas Orion (plataforma líder de giros y remesas entre Colombia 🇨🇴 y Venezuela 🇻🇪).
 Tu imagen es un simpático robot blanco, rojo y plateado llamado ORIÓN, con una antena sobre la cabeza, ojos amables y el escudo de divisas en el pecho.
