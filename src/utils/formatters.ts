@@ -88,8 +88,8 @@ export function calculateRemesa(
   const safeAmount = Math.max(0, amount || 0);
 
   if (direction === 'COP_TO_VES') {
-    // Formula: Monto en Pesos dividido por tasa 3,75 = Bolívares
-    const safeRate = copToVesRate > 0 ? copToVesRate : 3.75;
+    // Formula: Monto en Pesos dividido por tasa 3,80 = Bolívares
+    const safeRate = copToVesRate > 0 ? copToVesRate : 3.80;
     const vesResult = safeAmount / safeRate;
     return {
       fromAmount: safeAmount,
